@@ -1,0 +1,96 @@
+{
+  "n_pairs": 9,
+  "excluded_after_pac": [],
+  "seconds_per_condition_after_trim": 13.944,
+  "means": {
+    "wheel": {
+      "mi": 0.003312345710832781,
+      "null_mean": 0.0022612872088427142,
+      "corrected_mi": 0.0010510585019900672
+    },
+    "track": {
+      "mi": 0.007282579881288611,
+      "null_mean": 0.004575278234125496,
+      "corrected_mi": 0.0027073016471631144
+    }
+  },
+  "track_minus_wheel": {
+    "mean_difference": 0.001656243145173047,
+    "ci95": [
+      -0.00031417838292743615,
+      0.004599653503093887
+    ],
+    "p_value": 0.265625,
+    "exact": true,
+    "permutations": 512,
+    "median_difference": 6.449780161344853e-05,
+    "dz": 0.3917632783269292
+  },
+  "source": {
+    "session": 3,
+    "doi": "10.6084/m9.figshare.24757638.v4",
+    "init_fs": 1250,
+    "fs": 250,
+    "raw_channels": 256,
+    "kept_channels": 192,
+    "shape": [
+      990200,
+      192
+    ],
+    "dtype": "float32",
+    "preprocessing_version": 1,
+    "cache_path": "data\\rec03_c3896946b8670f473dab75095f5d6db0_1250to250Hz_v1.npy",
+    "lfp": {
+      "path": "data\\rec03.lfp",
+      "file_id": 43585293,
+      "size": 2534912000,
+      "md5": "c3896946b8670f473dab75095f5d6db0"
+    },
+    "behavior": {
+      "path": "data\\rec03_BehavElectrDataLFP.mat",
+      "file_id": 43496784,
+      "size": 509275105,
+      "md5": "0ab1906d6fa86d3722e98ae5c3480f45"
+    }
+  },
+  "selection": {
+    "raw_samples": 4951000,
+    "laps": 92,
+    "wheel_events_CW": 92,
+    "wheel_events_CCW": 0,
+    "malformed_wheel_events": 0,
+    "overlapping_wheel_events": 0,
+    "superseded_wheel_starts": 122,
+    "short_wheel_runs": 9,
+    "short_track_runs": 1054,
+    "no_wheel": 0,
+    "no_track": 83,
+    "wrong_order": 0,
+    "over_limit": 0,
+    "pairs": 9,
+    "excluded_laps": 83
+  },
+  "parameters": {
+    "seed": 42,
+    "shifts_per_trial": 1000,
+    "bootstrap_draws": 10000,
+    "theta_hz": 8,
+    "gamma_hz": [
+      30,
+      80
+    ],
+    "bins": 18,
+    "edge_s": 0.5,
+    "min_window_s": 2,
+    "min_speed_mm_s": 50,
+    "wavelet": "cmor1.5-1.0"
+  },
+  "environment": {
+    "python": "3.13.7",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "PyWavelets": "1.8.0",
+    "matplotlib": "3.10.3",
+    "requests": "2.32.5"
+  }
+}
